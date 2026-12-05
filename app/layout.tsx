@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   description:
     'AI voice over and dubbing demos for ElevenLabs: Voice Design v3, Projects, Sound Effects, and API workflows.',
   metadataBase: new URL(SITE.baseUrl),
-  alternates: { canonical: '/' },
+  alternates: { canonical: '/', languages: { 'x-default': '/' } },
   manifest: '/assets/site.webmanifest',
   icons: {
     icon: [
