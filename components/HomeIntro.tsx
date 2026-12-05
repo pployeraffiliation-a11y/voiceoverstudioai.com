@@ -58,7 +58,7 @@ export function HomeIntro({ lang }: { lang: Lang }) {
   return (
     <>
       <section className="studio-hero">
-        <Image alt="" className="studio-hero-image" src={STUDIO_HERO} width={1152} height={768} sizes="(max-width: 720px) 100vw, 680px" preload />
+        <Image alt="AI voiceover and video production studio" className="studio-hero-image" src={STUDIO_HERO} width={1152} height={768} sizes="(max-width: 720px) 100vw, 680px" preload />
         <div className="studio-hero-copy">
           <h1>{t.title}</h1>
           <p>{t.description}</p>
