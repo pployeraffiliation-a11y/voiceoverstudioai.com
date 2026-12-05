@@ -1,10 +1,10 @@
 ---
-title: "API de ElevenLabs (2026): cuándo usar batch y cuándo streaming"
-description: "Guía práctica de la API de ElevenLabs para 2026: batch vs streaming, estabilidad, caché, consistencia de voz, logs y cuándo la API llega demasiado pronto."
+title: "API de ElevenLabs 2027: Eleven v4, lotes y streaming"
+description: "Compara Eleven v4 y Turbo, elige entre generación por lotes y streaming, y consulta las novedades oficiales de ElevenAPI."
 canonical: "/blog/elevenlabs-api-2026-es"
 lang: "es"
 translationKey: "elevenlabs_api_2026"
-updatedAt: "2026-03-17"
+updatedAt: "2026-12-05"
 date: "2026-03-17"
 quickAnswer:
   - "Usa batch para assets largos y streaming para experiencias cortas y reactivas."
@@ -31,6 +31,15 @@ faq:
   - q: "¿Todos los equipos deberían empezar por la API?"
     a: "No. Si guiones, prompts y orden de revisión aún no son estables, la API llega demasiado pronto."
 ---
+
+<h2 id="elevenlabs-current">Modelos vigentes de ElevenAPI</h2>
+
+Usa `eleven_v4` o `eleven_v4_turbo` en la API de texto a voz. Registra el identificador de modelo, el de voz y el formato de cada toma aprobada. Antes de migrar un flujo de streaming, mide el tiempo hasta el primer audio con el mismo guion y tu propia conexión.
+
+Dubbing v2 admite más de 90 idiomas y está disponible a través de ElevenAPI. Empieza por un idioma de destino y comprueba la sincronización, los nombres y los cambios de hablante. En la API de Dubbing v2, editar transcripciones y regenerar segmentos requiere Enterprise.
+
+[ElevenLabs · Models](https://elevenlabs.io/docs/overview/models) · [ElevenLabs · Dubbing](https://elevenlabs.io/docs/overview/capabilities/dubbing)
+
 
 ## Batch vs streaming: la decisión real
 

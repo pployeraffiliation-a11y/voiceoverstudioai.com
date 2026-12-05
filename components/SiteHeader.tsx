@@ -4,7 +4,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { LanguageSelect } from '@/components/LanguageSelect';
-import { blogIndexPath, getLangFromPathname, guidePath, homePath, legalNoticePath, privacyPath, SITE, UI_TRANSLATIONS } from '@/lib/site';
+import { blogIndexPath, getLangFromPathname, guidePath, homePath, SITE, UI_TRANSLATIONS } from '@/lib/site';
 
 export function SiteHeader() {
   const pathname = usePathname() ?? '/';
@@ -14,8 +14,6 @@ export function SiteHeader() {
   const home = homePath(lang);
   const guide = guidePath(lang);
   const blog = blogIndexPath(lang);
-  const legal = legalNoticePath(lang);
-  const privacy = privacyPath(lang);
 
   const isKling = pathname.includes('kling');
   const isPictory = pathname.includes('pictory');
@@ -43,8 +41,6 @@ export function SiteHeader() {
           <nav aria-label="Primary" className="nav">
             <Link href={guide}>{t.guide}</Link>
             <Link href={blog}>{t.blog}</Link>
-            <Link href={privacy}>{t.privacy}</Link>
-            <Link href={legal}>{t.legal}</Link>
             <a className="cta-btn" data-cta="" href={ctaHref} rel="noopener noreferrer sponsored" target="_blank">
               {ctaLabel}
             </a>

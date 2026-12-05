@@ -4,21 +4,33 @@ import { FAQ } from '@/components/FAQ';
 import { CTABox } from '@/components/CTABox';
 import type { Post } from '@/lib/types';
 
+const labels = {
+  en: { updated: 'Updated', jump: 'Jump to', quick: 'Quick answer', next: 'Next steps', contents: 'On this page' },
+  fr: { updated: 'Mis à jour le', jump: 'Accès rapide', quick: 'En bref', next: 'À lire aussi', contents: 'Sur cette page' },
+  de: { updated: 'Aktualisiert am', jump: 'Direkt zu', quick: 'Kurz erklärt', next: 'Weiterführende Links', contents: 'Auf dieser Seite' },
+  es: { updated: 'Actualizado el', jump: 'Ir a', quick: 'En resumen', next: 'Sigue leyendo', contents: 'En esta página' },
+};
+
 export function ArticleLayout({ post }: { post: Post }) {
+  const lang = post.lang ?? 'en';
+  const t = labels[lang as keyof typeof labels] ?? labels.en;
+  const updatedDate = post.updatedAt && new Intl.DateTimeFormat(lang, {
+    dateStyle: 'long',
+    timeZone: 'UTC',
+  }).format(new Date(post.updatedAt));
+
   return (
     <article className="article stack">
       <header>
-        <div className="badges">
-          {post.type ? <span className="badge">{post.type.toUpperCase()}</span> : null}
-          {post.primaryKeyword ? <span className="badge">KW: {post.primaryKeyword}</span> : null}
-          {post.updatedAt ? <span className="badge">Updated: {new Date(post.updatedAt).toLocaleDateString()}</span> : null}
-        </div>
         <h1>{post.title}</h1>
         <p className="lede">{post.description}</p>
+        {updatedDate ? (
+          <p className="muted">{t.updated} <time dateTime={post.updatedAt}>{updatedDate}</time></p>
+        ) : null}
 
         {post.jumpLinks?.length ? (
           <div className="card">
-            <strong>Jump to</strong>
+            <strong>{t.jump}</strong>
             <ul className="list">
               {post.jumpLinks.map((j) => (
                 <li key={j.href}>
@@ -34,8 +46,8 @@ export function ArticleLayout({ post }: { post: Post }) {
         <div className="stack">
           {/* Quick answer block: visible fast */}
           {post.quickAnswer?.length ? (
-            <section className="card" aria-label="Quick answer">
-              <strong>Quick answer</strong>
+            <section className="card" aria-label={t.quick}>
+              <strong>{t.quick}</strong>
               <ul className="list">
                 {post.quickAnswer.map((x) => (
                   <li key={x}>{x}</li>
@@ -60,7 +72,7 @@ export function ArticleLayout({ post }: { post: Post }) {
           {/* Next steps */}
           {post.internalLinks?.length ? (
             <section className="card">
-              <h2 id="next-steps">Next steps</h2>
+              <h2 id="next-steps">{t.next}</h2>
               <ul className="list">
                 {post.internalLinks.map((l) => (
                   <li key={l.href}>
@@ -72,9 +84,9 @@ export function ArticleLayout({ post }: { post: Post }) {
           ) : null}
         </div>
 
-        <aside className="toc" aria-label="Table of contents">
+        <aside className="toc" aria-label={t.contents}>
           <div className="card">
-            <strong>On this page</strong>
+            <strong>{t.contents}</strong>
             <TableOfContents headings={post.headings} />
           </div>
         </aside>
