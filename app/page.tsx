@@ -38,7 +38,7 @@ import {
 } from '@/lib/site';
 
 export async function generateMetadata(): Promise<Metadata> {
-  const languages = Object.fromEntries(SITE.supportedLangs.map((l) => [l, homePath(l)]));
+  const languages = { ...Object.fromEntries(SITE.supportedLangs.map((l) => [l, homePath(l)])), 'x-default': '/' };
   const ogImage = STUDIO_HERO;
   const title = `${SITE.brandName} — AI voice, video and Kling AI guides`;
   const description =

@@ -37,7 +37,7 @@ import {
   youtubePath,
 } from '@/lib/site';
 
-const HOME_LANGUAGES = Object.fromEntries(SITE.supportedLangs.map((l) => [l, homePath(l)]));
+const HOME_LANGUAGES = { ...Object.fromEntries(SITE.supportedLangs.map((l) => [l, homePath(l)])), 'x-default': '/' };
 const OG_IMAGE = STUDIO_HERO;
 
 export const metadata: Metadata = {
