@@ -13,6 +13,7 @@ export type Frontmatter = {
   canonical?: string;
   lang?: string;
   translationKey?: string;
+  hreflangXDefault?: string;
   date?: string;
   updatedAt?: string;
   robots?: string;
@@ -34,6 +35,7 @@ export type DocMeta = {
   canonical: string;
   lang?: string;
   translationKey?: string;
+  hreflangXDefault?: string;
   date?: string;
   updatedAt?: string;
   robots?: string;
@@ -264,6 +266,7 @@ export async function getAllDocMetas(): Promise<DocMeta[]> {
       canonical: fm.canonical ?? routePath,
       lang: fm.lang,
       translationKey: fm.translationKey,
+      hreflangXDefault: fm.hreflangXDefault,
       date: fm.date,
       updatedAt: fm.updatedAt,
       robots: fm.robots,
@@ -296,6 +299,7 @@ export async function getDocMetaByRouteSegments(segments: string[]): Promise<Doc
     canonical: fm.canonical ?? routePath,
     lang: fm.lang,
     translationKey: fm.translationKey,
+    hreflangXDefault: fm.hreflangXDefault,
     date: fm.date,
     updatedAt: fm.updatedAt,
     robots: fm.robots,

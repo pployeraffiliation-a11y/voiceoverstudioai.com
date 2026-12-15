@@ -18,14 +18,20 @@ export function buildAlternates(meta: DocMeta, all: DocMeta[]): Metadata['altern
   }
 
   const languages: Record<string, string> = {};
+  let configuredDefault: string | undefined;
   for (const m of all) {
     if (m.translationKey !== meta.translationKey) continue;
     if (!m.lang) continue;
     languages[m.lang] = m.canonical ?? m.routePath;
+    configuredDefault ??= m.hreflangXDefault;
   }
 
-  if (languages.en && !languages['x-default']) {
-    languages['x-default'] = languages.en;
+  const knownDefault = configuredDefault && Object.values(languages).includes(configuredDefault)
+    ? configuredDefault
+    : undefined;
+  const fallback = languages.en ?? knownDefault;
+  if (fallback && !languages['x-default']) {
+    languages['x-default'] = fallback;
   }
 
   return {
