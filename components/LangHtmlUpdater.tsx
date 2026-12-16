@@ -15,7 +15,11 @@ export function LangHtmlUpdater() {
         if (link.rel !== 'alternate' || !link.hreflang || link.hreflang.toLowerCase() === 'x-default') {
           return false;
         }
-        return URL.canParse(link.href) && new URL(link.href).pathname.replace(/\/+$/, '') === route;
+        try {
+          return new URL(link.href).pathname.replace(/\/+$/, '') === route;
+        } catch {
+          return false;
+        }
       });
       document.documentElement.lang = alternate?.hreflang ?? getLangFromPathname(pathname);
     };
