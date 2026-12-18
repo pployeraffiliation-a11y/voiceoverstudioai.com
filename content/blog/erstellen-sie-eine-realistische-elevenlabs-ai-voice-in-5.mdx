@@ -64,7 +64,7 @@ Ein hypothetisches Beispiel für eine deutschsprachige Support-Stimme könnte so
 
 [ElevenLabs · Voice Design: Prompting guide](https://elevenlabs.io/docs/eleven-creative/voices/voice-design)
 
-Für Deutsch: Schreib möglichst `Native German` oder `Native German (Hochdeutsch)` an den Anfang des Prompts. Fehlt diese Angabe, kann die Stimme in Dialekt oder Akzent driften. Das ist kein Einzelfall, sondern ein bekanntes Muster beim Weglassen der Sprachspezifikation.
+Für Deutsch: Schreib `Native German` oder `Native German (Hochdeutsch)` an den Anfang des Prompts. Fehlt diese Angabe, kann die Stimme in Dialekt oder Akzent driften – ein bekanntes Muster beim Weglassen der Sprachspezifikation. Höre dir die generierten Varianten anschließend an und prüfe, ob die Aussprache zur gewünschten Sprachvariante passt.
 
 <h2>3) Qualität, Tempo und Klang gezielt steuern</h2>
 
@@ -80,7 +80,7 @@ Vermeide das Wort `accent`, wenn du Betonung oder Intonationsmuster meinst, da e
 
 <h2>4) Den Preview-Text richtig wählen</h2>
 
-Der Preview-Text ist kein neutrales Testmedium, sondern ein Skript, das die Stimmperformance formt. Ein Mismatch zwischen Prompt-Intention und Textinhalt führt zu inkonsistenten Ergebnissen. Wenn der Prompt eine ruhige, reflektierte Stimme beschreibt, sollte der Preview-Text keine aufgeregten Ausrufezeichen enthalten.
+Der Preview-Text ist kein neutrales Testmedium, sondern ein Skript, das die Stimmperformance formt. Ein Mismatch zwischen Prompt-Intention und Textinhalt führt zu inkonsistenten Ergebnissen. Wähle daher einen Ausschnitt, der zum angestrebten Stimmprofil passt: Beschreibt der Prompt eine ruhige, reflektierte Stimme, sollte auch der Vorschautext in diesem Ton gehalten sein – ohne aufgeregte Ausrufezeichen oder hektische Formulierungen.
 
 Längere Previews produzieren in der Regel stabilere Ausgaben als kurze Sätze. Ein vollständiger Satz oder ein kurzer Absatz gibt dem Modell genug Kontext für Tempo, Pausen und Stimmführung. Wähle einen Textabschnitt, der dem späteren Produktionsmaterial ähnelt: für Werbung also einen knappen, aktiven Satz; für eine Hörbuch-Narration eher eine ruhige, deskriptive Passage.
 
@@ -97,12 +97,12 @@ Typische Iterationsschritte:
 3. Qualitätsdeskriptor anpassen: Wenn die Stimme zu generisch klingt, `good quality` statt `studio quality` testen.
 4. Preview-Text verlängern: Bei inkonsistenter Ausgabe mit einem längeren Testabschnitt neu generieren.
 
-Bevor du eine Variante speicherst, lohnt es sich, den Preview-Text gegen einen Abschnitt aus dem geplanten Produktionsmaterial auszutauschen und erneut zu generieren. Laut ElevenLabs-Dokumentation liefern längere Vorschautexte stabilere und ausdrucksstärkere Ergebnisse. Kurze Texte können abrupt oder inkonsistent klingen, vor allem beim Einschätzen subtiler Qualitäten wie Ton oder Tempo.
+Bevor du eine Variante speicherst, lohnt es sich, den Preview-Text gegen einen Abschnitt aus dem geplanten Produktionsmaterial auszutauschen und erneut zu generieren. Teste die Varianten mit demselben Ausschnitt und achte beim direkten Vergleich besonders auf Aussprache, Tempo und Tonfall. Laut ElevenLabs-Dokumentation liefern längere Vorschautexte stabilere und ausdrucksstärkere Ergebnisse; kurze Texte können abrupt oder inkonsistent klingen, vor allem beim Einschätzen subtiler Qualitäten wie Ton oder Pausen.
 
 Für mehrsprachige Projekte lohnt es sich, für jede Zielsprache einen eigenen Voice-Design-Prompt zu erstellen, statt eine generierte Stimme in andere Sprachen zu übertragen. Wie das in einem Dubbing-Kontext funktioniert, beschreibt der [ElevenLabs Dubbing-Workflow (2026)](/blog/elevenlabs-dubbing-2026-de).
 
 Wenn du Stimmen programmatisch erstellen oder einbinden willst, bietet die [ElevenLabs API (2026)](/blog/elevenlabs-api-2026-de) dafür den entsprechenden Endpunkt — inklusive Voice-Design-API-Zugang.
 
-Eine Stimme, die im Preview überzeugend klingt, aber im Produktionsskript driftet, ist noch keine produktionsreife Stimme. Teste sie deshalb mit einem repräsentativen Ausschnitt aus deinem echten Skript. Das gibt einen deutlich besseren Hinweis auf die tatsächliche Eignung, auch wenn kein Test eine Garantie für alle späteren Einsatzszenarien bieten kann.
+Eine Stimme, die im Preview überzeugend klingt, aber im Produktionsskript driftet, ist noch keine produktionsreife Stimme. Höre sie dir deshalb mit einem repräsentativen Ausschnitt aus deinem echten Skript an und prüfe, ob Aussprache, Rhythmus und Klang zur geplanten Anwendung passen. Das gibt einen deutlich besseren Hinweis auf die tatsächliche Eignung, auch wenn kein Test alle späteren Einsatzszenarien abdecken kann.
 
 </section>
