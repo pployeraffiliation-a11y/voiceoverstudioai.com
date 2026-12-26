@@ -1,0 +1,79 @@
+---
+hreflangXDefault: "/blog/create-video-voiceovers-with-elevenlabs-complete-workflow-20"
+title: "Create video voiceovers with ElevenLabs — complete workflow (2026)"
+description: "Step-by-step workflow to create, align, caption and export a video voiceover in ElevenLabs Studio — from new project to final render."
+canonical: "/blog/create-video-voiceovers-with-elevenlabs-complete-workflow-20"
+lang: "en"
+translationKey: "create_video_voiceovers_elevenlabs_workflow"
+updatedAt: "2026-12-26"
+date: "2026-12-26"
+internalLinks:
+  - href: "/blog/elevenlabs-for-youtube-2026"
+    anchor: "ElevenLabs for YouTube (2026)"
+  - href: "/blog/elevenlabs-dubbing-2026"
+    anchor: "ElevenLabs Dubbing workflow (2026)"
+  - href: "/blog/elevenlabs-projects-2026"
+    anchor: "ElevenLabs Projects (2026): structuring long-form"
+  - href: "/guide-elevenlabs"
+    anchor: "ElevenLabs guide: demos & workflows"
+  - href: "/blog/ai-voiceover-2026"
+    anchor: "AI voiceover 2026"
+---
+
+<section className="article-hero">
+  <p className="tag">Workflow · Updated Jan 2026</p>
+  <h1>Create video voiceovers with ElevenLabs — complete workflow (2026)</h1>
+  <p className="article-meta">VoiceOverStudioAI Editorial · ~10 min.</p>
+  <div className="hero-subtle">
+    <p>A practical, step-by-step walkthrough of ElevenLabs Studio's video voiceover workflow — from creating a project to exporting the finished file.</p>
+    <div className="hero-cta-row">
+      <a className="cta-btn" data-cta="" href="https://try.elevenlabs.io/ngxkdu61n0np">Try ElevenLabs</a>
+      <a className="secondary-link" href="https://www.youtube.com/watch?v=VDwTSuKbrg8" rel="noopener noreferrer" target="_blank">Watch studio walkthrough</a>
+    </div>
+    <img alt="ElevenLabs Studio interface screenshot" className="hero-tablet" height="2175" loading="lazy" src="/assets/images/capture-dashboard.png" width="3810" />
+  </div>
+</section>
+
+<section className="article-body lang-block active" data-lang="en">
+
+<h2>Starting a video project in Studio</h2>
+
+<p>Open the Studio home page and create a new project. You have three entry points: type a prompt, pick an Inspiration from the gallery, or go to <strong>+ New blank project → Video project (New)</strong>. The blank route gives you the most control over what goes in and when — useful if you already have a finished video file and a written script ready to go.</p>
+
+<p>Source: <a href="https://elevenlabs.io/docs/help-center/product/studio/studio/how-can-i-create-a-voiceover-for-my-video-using-studio" rel="noopener noreferrer" target="_blank">ElevenLabs Help Center — How can I create a voiceover for my video using Studio?</a></p>
+
+<h2>Adding video and voiceover from the Library panel</h2>
+
+<p>Once inside the project, the Library panel is where assets enter the timeline. The sequence matters:</p>
+
+<ol>
+  <li>Select <strong>Create +</strong> in the Library panel.</li>
+  <li>Select <strong>Upload</strong> to bring in your existing video file, or select <strong>Video</strong> if you want Studio to generate one.</li>
+  <li>Select <strong>Speech</strong> to generate the voiceover audio.</li>
+  <li>Drag the video clip and the speech clip from the Library onto the timeline.</li>
+  <li>Adjust both clips on the timeline until the voiceover lines up with the visuals.</li>
+</ol>
+
+<p>That fifth step — alignment — is where most first attempts stumble. A common scenario: you record a 90-second voiceover for a product demo, drop both clips onto the timeline, and immediately notice that the spoken explanation of a feature arrives two seconds before the screen shows it. The fix is to drag the speech clip to the right until its waveform peak sits under the frame where the action happens. This is a hypothetical example, but the visual check is straightforward: scrub through the timeline a few times at the join points rather than playing the whole thing straight through.</p>
+
+<h2>Editing narration in the Script panel</h2>
+
+<p>The Script panel lets you edit the narration text directly, or switch the voice and model assigned to the track. Both actions require regeneration — Studio will not silently update the existing audio. That means two things in practice: keep the Script panel open while you review the first draft, and treat regeneration as a deliberate step, not an auto-save. If you change a single sentence, only that segment needs to be regenerated, so do not rewrite the whole script at once if you can avoid it.</p>
+
+<p>Choosing the right voice for a video voiceover involves more than a quick preview. Listen to a full paragraph at the pace your script actually runs — fast-cut product demos and slow documentary narration need different delivery. If the first voice sounds flat on a mid-sentence pause, try another rather than trying to fix it in the Script text. For longer productions, see how <a href="/blog/elevenlabs-projects-2026">ElevenLabs Projects handles structuring long-form audio</a>, which uses a similar script-first approach but with more granular segment control.</p>
+
+<h2>Adding captions</h2>
+
+<p>Open the Captions panel and select the voiceover track as the caption source. Studio generates a transcript from the audio; you can then edit that transcript and adjust caption style before export. Two things worth checking manually: proper nouns the transcript mishears (product names, place names, speaker names), and line breaks that land at an awkward reading pace. Captions sourced from the voiceover track stay in sync because they reference the same audio — if you regenerate the speech clip, revisit the captions panel to confirm the transcript still matches.</p>
+
+<p>If the video will be published on YouTube, automatic captions may be published when they are available. You can also add subtitles and captions by uploading a supported file in YouTube Studio or during the upload process. Before publishing, compare that track with the captions you created in Studio and check the transcript and timing. Use the <a href="/blog/elevenlabs-for-youtube-2026">ElevenLabs for YouTube workflow</a> as a checklist for the upload process, and verify each step in YouTube Studio. (<a href="https://support.google.com/youtube/answer/2734796">support.google.com</a>)</p>
+
+<h2>Exporting the finished video</h2>
+
+<p>Select <strong>Export</strong> to render and download the finished file. Before you click it, run one final check: play the last few seconds of the timeline to confirm the voiceover ends cleanly and does not clip the closing frame. Export renders both audio and video together, so there is no separate audio bounce step.</p>
+
+<p>What this workflow does not cover: if you need the same voiceover delivered in another language over the same video, that is a different process — see the <a href="/blog/elevenlabs-dubbing-2026">ElevenLabs Dubbing workflow</a> for how that works. Studio's video voiceover feature and Dubbing are separate tools with separate timelines, so do not expect to move a project between them without starting the asset process again.</p>
+
+<p>The honest limitation here is alignment. Studio gives you manual control over clip positioning on the timeline, which is precise but takes time on longer videos with many cut points. If your video has frequent scene changes — say, a tutorial with fifteen distinct steps — expect to spend as much time on alignment as on script editing. That is not a flaw in the tool; it reflects what voiceover alignment actually requires at a professional level. The <a href="/guide-elevenlabs">ElevenLabs guide with demos and workflows</a> shows examples of this in action if you want to see the interface before committing to a project structure.</p>
+
+</section>
