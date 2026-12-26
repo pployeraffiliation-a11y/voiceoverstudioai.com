@@ -46,11 +46,11 @@ ElevenLabs offers three distinct capabilities (text-to-speech, Instant Voice Clo
 
 <h2>TTS: Eleven v4 and where it delivers</h2>
 
-The current flagship is Eleven v4, described by ElevenLabs as their "most emotive model" ([elevenlabs.io/pricing](https://elevenlabs.io/pricing)). It supports over 90 languages alongside Eleven v4 Turbo, which trades some expressiveness for a faster audio start, useful when latency matters more than nuance, such as in real-time agent applications.
+ElevenLabs describes Eleven v4 as its "most emotive model" ([elevenlabs.io/pricing](https://elevenlabs.io/pricing)). Compare the available models against your own script before choosing one.
 
-For production use, the meaningful difference between v4 and Turbo shows up in narration with emotional range: long documentary-style scripts, audiobook chapters, or explainer videos with tonal shifts. Turbo is better suited to notifications, IVR prompts, or any output where the listener expects neutral delivery. If you are comparing both, run the same 200-word passage through each at identical stability and similarity settings. That is a reproducible test you can repeat across voices and use as your internal benchmark.
+For a repeatable production test, generate the same 200-word passage with each model. Match available settings and assess pronunciation, timing, emotional range and time until playback. Use the results to choose the model that fits your project.
 
-What does not work well: ElevenLabs TTS on the web is capped at 10,000 characters per generation for Eleven v4 and 5,000 for other models ([elevenlabs.io/pricing](https://elevenlabs.io/pricing)). Longer projects need the Projects / Studio feature or the API. The free tier gives 10,000 credits per month, at 1 credit per character for TTS on the web, so 10,000 characters total, roughly four to five minutes of audio depending on speech rate. That is enough to test, not enough to produce.
+Check the current per-generation character limits and credit allowance ([elevenlabs.io/pricing](https://elevenlabs.io/pricing)). Test on a short section, then estimate the credit budget for the full script.
 
 For a detailed look at credits per product and what each plan includes, see [ElevenLabs Pricing 2026: choosing the right plan](/blog/elevenlabs-pricing-2026) rather than repeating the full table here.
 
@@ -58,17 +58,17 @@ For a detailed look at credits per product and what each plan includes, see [Ele
 
 The two cloning modes are fundamentally different products.
 
-**Instant Voice Cloning (IVC)** is available from the Starter plan ($6/month billed monthly, or $5/month on annual billing per [elevenlabs.io/pricing](https://elevenlabs.io/pricing)). It creates a voice from a short audio sample, and a few minutes of clean speech is typically enough to register. The result captures timbre and basic prosody but will not reproduce the full range of a speaker's natural variation. It is a quick clone, not a studio-grade replica.
+**Instant Voice Cloning (IVC)** is available from the Starter plan ([elevenlabs.io/pricing](https://elevenlabs.io/pricing)). Use a clean recording of a voice you have the right and consent to clone, and compare the results with the sample.
 
 **Professional Voice Cloning (PVC)** is restricted to your own voice. ElevenLabs requires voice verification ([https://elevenlabs.io/docs/eleven-creative/voices/voice-cloning](https://elevenlabs.io/docs/eleven-creative/voices/voice-cloning)). Check the current plan requirements before subscribing.
 
 For anyone considering voice cloning work involving other speakers (clients, talent, public figures), read [Voice Cloning Safety & Rights 2026](/blog/voice-cloning-safety-rights-2026) before proceeding. The legal and consent landscape is uneven across jurisdictions, and the platform's own rules are stricter than many users assume.
 
 **How to test IVC methodically:**
-1. Record a clean 2–5 minute sample in a treated space (or a quiet room with a duvet behind you), consistent mic distance, no background noise.
+1. Aim for 1–2 minutes of clean audio in a quiet space, with consistent microphone distance and no background noise.
 2. Create the clone, then generate 3–4 short passages across different emotional registers: neutral statement, mild enthusiasm, a question.
 3. Compare the generated output against your original recording using headphones. Listen for artefacts on sibilants, unnatural pauses at punctuation, and pitch drift on longer sentences.
-4. Regenerate any passage twice more with the same text to check consistency. IVC clones can be less stable than PVC across generations.
+4. Regenerate a sample with the same text and settings to check consistency.
 
 This gives you a repeatable baseline rather than a single impression.
 
@@ -96,7 +96,7 @@ All prices from [https://elevenlabs.io/pricing](https://elevenlabs.io/pricing), 
 - **Starter ($6/month):** 30,000 credits, commercial licence, Instant Voice Cloning, Dubbing Studio, Image & Video.
 - **Creator ($22/month):** 121,000 credits, Professional Voice Cloning, additional credits available.
 - **Pro ($99/month):** 600,000 credits, 44.1 kHz PCM audio output via API, 192 kbps quality.
-- Scale ($299/month) : 1 800 000 crédits, 660 emplacements de voix personnalisées, 3 emplacements Professional Voice Clone et des clés API de compte de service.
+- Scale ($299/month): 1,800,000 credits, 660 custom voice slots and 3 Professional Voice Clone slots.
 - **Business ($990/month):** 6,000,000 credits, 10 PVC slots, low-latency TTS as low as 5¢/minute.
 - **Enterprise:** Custom pricing, custom terms, HIPAA BAAs, SSO, fully managed dubbing via Productions, elevated concurrency.
 
@@ -106,15 +106,15 @@ For annual billing: $60 (Starter), $220 (Creator), $990 (Pro), $2,990 (Scale), $
 
 <h2>Where ElevenLabs does not win by default</h2>
 
-The voice library covers 90+ languages, but quality varies. Eleven v4 performs well on major European languages and English; for less-resourced languages, test before committing—some voices exhibit flat prosody or mispronunciation on names and loanwords that can require manual correction via the Projects editor.
+Include names and loanwords in the language and accent you need. Listen to the samples before committing to a voice or model.
 
-Concurrency limits are tiered. Free and Starter users have limited concurrent requests (3 and 3 respectively per [elevenlabs.io/pricing](https://elevenlabs.io/pricing)). If you are building a product that sends multiple simultaneous TTS requests, you will hit these limits quickly. Pro starts at 10 concurrent requests and Scale at 15. Enterprise offers elevated limits under custom terms.
+La page de tarification d'ElevenLabs ([elevenlabs.io/pricing](https://elevenlabs.io/pricing)) indique 2 requêtes simultanées pour le plan Starter et 3 pour le plan Free. Vérifiez la limite applicable au produit et au plan que vous avez choisis.
 
 If your use case involves a language or accent where ElevenLabs' quality is marginal, or if you need on-premise deployment or specific data residency guarantees, [ElevenLabs Alternatives 2026](/blog/elevenlabs-alternatives-2026) covers what to compare and when switching makes sense.
 
 For specific production contexts, the most direct guides are [ElevenLabs for YouTube 2026](/blog/elevenlabs-for-youtube-2026), [ElevenLabs for Podcasts 2026](/blog/elevenlabs-for-podcasts-2026), [ElevenLabs for E-Learning 2026](/blog/elevenlabs-for-elearning-2026), and [ElevenLabs for Ads 2026](/blog/elevenlabs-for-ads-2026).
 
-The Startup Grants Program is worth checking if you are building a new product: ElevenLabs lists 12 months free with 33 million characters for qualifying startups ([elevenlabs.io/pricing](https://elevenlabs.io/pricing)). Eligibility requirements are not detailed on the pricing page; contact ElevenLabs directly to verify current criteria.
+If you are building a conversational AI agent, check the Startup Grants Program and current eligibility ([elevenlabs.io/pricing](https://elevenlabs.io/pricing)).
 
 <h2>The decision point</h2>
 
