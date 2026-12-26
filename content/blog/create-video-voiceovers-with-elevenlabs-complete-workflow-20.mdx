@@ -21,7 +21,7 @@ internalLinks:
 ---
 
 <section className="article-hero">
-  <p className="tag">Workflow · Updated Jan 2026</p>
+  <p className="tag">Workflow · Updated Dec 2026</p>
   <h1>Create video voiceovers with ElevenLabs — complete workflow (2026)</h1>
   <p className="article-meta">VoiceOverStudioAI Editorial · ~10 min.</p>
   <div className="hero-subtle">
@@ -54,17 +54,17 @@ internalLinks:
   <li>Adjust both clips on the timeline until the voiceover lines up with the visuals.</li>
 </ol>
 
-<p>That fifth step — alignment — is where most first attempts stumble. A common scenario: you record a 90-second voiceover for a product demo, drop both clips onto the timeline, and immediately notice that the spoken explanation of a feature arrives two seconds before the screen shows it. The fix is to drag the speech clip to the right until its waveform peak sits under the frame where the action happens. This is a hypothetical example, but the visual check is straightforward: scrub through the timeline a few times at the join points rather than playing the whole thing straight through.</p>
+<p>That fifth step — alignment — is where most first attempts stumble. As a hypothetical example: imagine you record a 90-second voiceover for a product demo, drop both clips onto the timeline, and notice that the spoken explanation of a feature arrives roughly two seconds before the screen shows it. The fix is to drag the speech clip to the right until its waveform peak sits under the frame where the action happens. The visual check is straightforward: scrub through the timeline a few times at the join points rather than playing the whole thing straight through.</p>
 
 <h2>Editing narration in the Script panel</h2>
 
-<p>The Script panel lets you edit the narration text directly, or switch the voice and model assigned to the track. Both actions require regeneration — Studio will not silently update the existing audio. That means two things in practice: keep the Script panel open while you review the first draft, and treat regeneration as a deliberate step, not an auto-save. If you change a single sentence, only that segment needs to be regenerated, so do not rewrite the whole script at once if you can avoid it.</p>
+<p>The Script panel lets you edit the narration text directly, or switch the voice and model assigned to the track. Both actions require regeneration — Studio will not silently update the existing audio. That means two things in practice: keep the Script panel open while you review the first draft, and treat regeneration as a deliberate step, not an auto-save. If you change a single sentence, select the paragraph you changed and regenerate it, so do not rewrite the whole script at once if you can avoid it.</p>
 
 <p>Choosing the right voice for a video voiceover involves more than a quick preview. Listen to a full paragraph at the pace your script actually runs — fast-cut product demos and slow documentary narration need different delivery. If the first voice sounds flat on a mid-sentence pause, try another rather than trying to fix it in the Script text. For longer productions, see how <a href="/blog/elevenlabs-projects-2026">ElevenLabs Projects handles structuring long-form audio</a>, which uses a similar script-first approach but with more granular segment control.</p>
 
 <h2>Adding captions</h2>
 
-<p>Open the Captions panel and select the voiceover track as the caption source. Studio generates a transcript from the audio; you can then edit that transcript and adjust caption style before export. Two things worth checking manually: proper nouns the transcript mishears (product names, place names, speaker names), and line breaks that land at an awkward reading pace. Captions sourced from the voiceover track stay in sync because they reference the same audio — if you regenerate the speech clip, revisit the captions panel to confirm the transcript still matches.</p>
+<p>Open the Captions panel and select the voiceover track as the caption source. Studio generates a transcript from the audio; you can then edit that transcript and adjust caption style before export. Two things worth checking manually: proper nouns the transcript mishears (product names, place names, speaker names), and line breaks that land at an awkward reading pace. Check the caption timing against the voiceover track — if you regenerate the speech clip, revisit the captions panel to confirm the transcript still matches.</p>
 
 <p>If the video will be published on YouTube, automatic captions may be published when they are available. You can also add subtitles and captions by uploading a supported file in YouTube Studio or during the upload process. Before publishing, compare that track with the captions you created in Studio and check the transcript and timing. Use the <a href="/blog/elevenlabs-for-youtube-2026">ElevenLabs for YouTube workflow</a> as a checklist for the upload process, and verify each step in YouTube Studio. (<a href="https://support.google.com/youtube/answer/2734796">support.google.com</a>)</p>
 
@@ -72,8 +72,8 @@ internalLinks:
 
 <p>Select <strong>Export</strong> to render and download the finished file. Before you click it, run one final check: play the last few seconds of the timeline to confirm the voiceover ends cleanly and does not clip the closing frame. Export renders both audio and video together, so there is no separate audio bounce step.</p>
 
-<p>What this workflow does not cover: if you need the same voiceover delivered in another language over the same video, that is a different process — see the <a href="/blog/elevenlabs-dubbing-2026">ElevenLabs Dubbing workflow</a> for how that works. Studio's video voiceover feature and Dubbing are separate tools with separate timelines, so do not expect to move a project between them without starting the asset process again.</p>
+<p>What this workflow does not cover: if you need the same voiceover delivered in another language over the same video, that is a different process — see the <a href="/blog/elevenlabs-dubbing-2026">ElevenLabs Dubbing workflow</a> for how that works. Studio's video voiceover feature and Dubbing are separate tools with separate timelines.</p>
 
-<p>The honest limitation here is alignment. Studio gives you manual control over clip positioning on the timeline, which is precise but takes time on longer videos with many cut points. If your video has frequent scene changes — say, a tutorial with fifteen distinct steps — expect to spend as much time on alignment as on script editing. That is not a flaw in the tool; it reflects what voiceover alignment actually requires at a professional level. The <a href="/guide-elevenlabs">ElevenLabs guide with demos and workflows</a> shows examples of this in action if you want to see the interface before committing to a project structure.</p>
+<p>The honest limitation here is alignment. Studio gives you manual control over clip positioning on the timeline, which is precise but demands attention at every scene change. If your video has frequent cuts — say, a tutorial with fifteen distinct steps — check each transition carefully rather than assuming the speech clip holds its position throughout. That is not a flaw in the tool; it reflects what voiceover alignment actually requires at a professional level. The <a href="/guide-elevenlabs">ElevenLabs guide with demos and workflows</a> shows examples of this in action if you want to see the interface before committing to a project structure.</p>
 
 </section>
