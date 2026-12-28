@@ -821,3 +821,4 @@ blockquote {
 }
 
 pre{max-width:100%;white-space:pre-wrap;overflow-wrap:anywhere}
+@media (max-width:480px){.table{display:block;overflow-x:auto}}
