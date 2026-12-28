@@ -27,6 +27,7 @@ export const UI_TRANSLATIONS: Record<
     contact: string;
     cookie: string;
     accept: string;
+    refuse: string;
   }
 > = {
   en: {
@@ -40,8 +41,9 @@ export const UI_TRANSLATIONS: Record<
     legal: 'Legal notice',
     cta: 'Join ElevenLabs',
     contact: 'Contact',
-    cookie: 'We use cookies for analytics (GA4) and performance insights. You can opt out anytime.',
+    cookie: 'We use analytics cookies (GA4) only if you accept them.',
     accept: 'Accept',
+    refuse: 'Refuse',
   },
   fr: {
     home: 'Accueil',
@@ -54,9 +56,9 @@ export const UI_TRANSLATIONS: Record<
     legal: 'Mentions légales',
     cta: 'Découvrir ElevenLabs',
     contact: 'Contact',
-    cookie:
-      'Nous utilisons des cookies pour l’analytics (GA4) et la performance. Vous pouvez les refuser à tout moment.',
+    cookie: 'Nous utilisons des cookies de mesure d’audience (GA4) seulement si vous les acceptez.',
     accept: 'Accepter',
+    refuse: 'Refuser',
   },
   de: {
     home: 'Start',
@@ -69,8 +71,9 @@ export const UI_TRANSLATIONS: Record<
     legal: 'Impressum',
     cta: 'ElevenLabs entdecken',
     contact: 'Kontakt',
-    cookie: 'Wir verwenden Cookies für Analytics (GA4) und Performance-Insights. Sie können jederzeit ablehnen.',
+    cookie: 'Wir verwenden Analyse-Cookies (GA4) nur, wenn Sie zustimmen.',
     accept: 'Akzeptieren',
+    refuse: 'Ablehnen',
   },
   es: {
     home: 'Inicio',
@@ -83,8 +86,9 @@ export const UI_TRANSLATIONS: Record<
     legal: 'Aviso legal',
     cta: 'Explorar ElevenLabs',
     contact: 'Contacto',
-    cookie: 'Usamos cookies para analíticas (GA4) y rendimiento. Puedes desactivarlas cuando quieras.',
+    cookie: 'Solo usamos cookies de análisis (GA4) si las acepta.',
     accept: 'Aceptar',
+    refuse: 'Rechazar',
   },
 };
 

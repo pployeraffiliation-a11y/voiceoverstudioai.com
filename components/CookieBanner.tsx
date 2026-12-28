@@ -37,7 +37,7 @@ export function CookieBanner() {
     try {
       const consent = localStorage.getItem('vo_cookies');
       if (consent === 'accepted') ensureGa4Loaded();
-      if (consent !== 'accepted') setHidden(false);
+      if (consent !== 'accepted' && consent !== 'refused') setHidden(false);
     } catch {
       setHidden(false);
     }
@@ -53,12 +53,26 @@ export function CookieBanner() {
     setHidden(true);
   }
 
+  function refuse() {
+    try {
+      localStorage.setItem('vo_cookies', 'refused');
+    } catch {
+      // ignore
+    }
+    setHidden(true);
+  }
+
   return (
     <div className={`cookie-banner ${hidden ? 'hidden' : ''}`} id="cookie-banner">
       <p>{t.cookie}</p>
-      <button className="cta" id="accept-cookies" onClick={accept} type="button">
-        {t.accept}
-      </button>
+      <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10 }}>
+        <button className="cta" id="refuse-cookies" onClick={refuse} type="button">
+          {t.refuse}
+        </button>
+        <button className="cta" id="accept-cookies" onClick={accept} type="button">
+          {t.accept}
+        </button>
+      </div>
     </div>
   );
 }
