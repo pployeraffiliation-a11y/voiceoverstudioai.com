@@ -30,14 +30,14 @@ Cuando ninguna voz de la biblioteca encaja con el personaje o el tono que necesi
 
 <pre><code>Idioma nativo. Género, rango de edad. Nivel de calidad. Persona: 2–5 palabras. Emoción: 2–3 adjetivos. 1–2 frases sobre timbre, ritmo y estilo de interpretación.</code></pre>
 
-<p>Seguir esa estructura no garantiza el resultado exacto, pero reduce la variabilidad entre generaciones. Si el prompt es demasiado vago, las tres opciones generadas pueden sonar indistinguibles entre sí.</p>
+<p>Seguir esa estructura no garantiza el resultado exacto, pero reduce la variabilidad entre generaciones. Si el prompt es demasiado vago, el resultado puede alejarse de la voz que imaginas.</p>
 
 <h2>2) Un prompt de ejemplo situado</h2>
 
 <p>Supón que necesitas una voz para el narrador de un pódcast de historia latinoamericana: hombre adulto, tono cálido pero con peso, ritmo pausado. Un prompt que sigue el formato oficial podría ser:</p>
 
 <blockquote>
-<p>Español nativo, variante latinoamericana (México o Colombia, sin rasgos de español peninsular). Hombre, 45–55 años. Calidad de estudio. Persona: narrador histórico reflexivo. Emoción: sereno, gravitante, pausado. Voz grave y cálida, con resonancia media-baja. Ritmo deliberado y medido, como si eligiera cada palabra. Sin artificios ni énfasis exagerado.</p>
+<p>Español nativo, variante latinoamericana (México o Colombia, sin rasgos de español peninsular). Hombre, 45–55 años. Calidad de estudio. Persona: narrador histórico reflexivo. Emoción: sereno, gravitante, cercano. Voz grave y cálida, con resonancia media-baja. Ritmo deliberado y medido, como si eligiera cada palabra. Sin artificios ni énfasis exagerado.</p>
 </blockquote>
 
 <p>El texto de previsualización debe ser coherente con ese perfil. Usar una frase agitada o coloquial produciría una incoherencia que el modelo intenta resolver, generalmente con resultados inconsistentes. <a href="https://elevenlabs.io/docs/es/eleven-creative/voices/voice-design" rel="noopener noreferrer" target="_blank">ElevenLabs · Diseño de Voz</a></p>
@@ -48,7 +48,7 @@ Cuando ninguna voz de la biblioteca encaja con el personaje o el tono que necesi
 <p>«El río tardó siglos en trazar ese camino. Los que lo cruzaron primero no sabían que estaban escribiendo historia; simplemente buscaban el otro lado.»</p>
 </blockquote>
 
-<p>Frases cortas como «Hola, bienvenido» no permiten que el modelo exprese el ritmo ni el timbre descritos en el prompt. La documentación confirma que los textos de previsualización más largos producen resultados más estables. <a href="https://elevenlabs.io/docs/es/eleven-creative/voices/voice-design" rel="noopener noreferrer" target="_blank">ElevenLabs · Diseño de Voz</a></p>
+<p>Las frases cortas como «Hola, bienvenido» a veces suenan abruptas o inconsistentes. Según la documentación, los textos de previsualización más largos suelen producir resultados más estables y expresivos. <a href="https://elevenlabs.io/docs/es/eleven-creative/voices/voice-design" rel="noopener noreferrer" target="_blank">ElevenLabs · Diseño de Voz</a></p>
 
 <h2>3) Cambiar el ritmo: mismo timbre, otra intención</h2>
 
@@ -57,16 +57,12 @@ Cuando ninguna voz de la biblioteca encaja con el personaje o el tono que necesi
 <p>Variante con ritmo más ágil:</p>
 
 <blockquote>
-<p>Español nativo, variante latinoamericana (México o Colombia, sin rasgos de español peninsular). Hombre, 45–55 años. Calidad de estudio. Persona: narrador histórico reflexivo. Emoción: directo, enérgico, fluido. Voz grave y cálida, con resonancia media-baja. Ritmo ágil y constante, cadencia uniforme entre palabras, sin pausas largas.</p>
+<p>Español nativo, variante latinoamericana (México o Colombia, sin rasgos de español peninsular). Hombre, 45–55 años. Calidad de estudio. Persona: narrador histórico reflexivo. Emoción: sereno, gravitante, cercano. Voz grave y cálida, con resonancia media-baja. Ritmo ágil y constante, sin pausas largas. Sin artificios ni énfasis exagerado.</p>
 </blockquote>
 
-<p>El texto de previsualización también debería reflejar ese cambio:</p>
+<p>Usa el mismo texto de previsualización y la misma escala de guía en las dos pruebas. Así, el ritmo es lo único que cambias.</p>
 
-<blockquote>
-<p>«Tres batallas, dos tratados y un viaje de seis semanas: así nació la alianza que nadie esperaba.»</p>
-</blockquote>
-
-<p>La comparación entre ambas generaciones —mismo timbre, ritmo diferente— ayuda a detectar si el modelo está respetando el atributo de ritmo o ignorándolo. Si las dos suenan iguales, ajusta la escala de guía hacia valores más altos y reformula el descriptor de ritmo con más precisión. <a href="https://elevenlabs.io/docs/es/eleven-creative/voices/voice-design" rel="noopener noreferrer" target="_blank">ElevenLabs · Diseño de Voz</a></p>
+<p>La comparación entre ambas generaciones —misma descripción, ritmo diferente— ayuda a detectar si el modelo respeta el ritmo pedido. El timbre puede variar de una generación a otra, así que compara varias muestras. Si las dos suenan iguales, ajusta la escala de guía hacia valores más altos y reformula el descriptor de ritmo con más precisión. <a href="https://elevenlabs.io/docs/es/eleven-creative/voices/voice-design" rel="noopener noreferrer" target="_blank">ElevenLabs · Diseño de Voz</a></p>
 
 <p>Para profundizar en cómo estructurar prompts para distintos casos de uso, consulta la guía de <a href="/blog/elevenlabs-prompts-2026-es">prompts de ElevenLabs (2026): patrones para producción</a>. Si tu objetivo es integrar la voz resultante en un flujo de producción de voiceover, la <a href="/blog/ai-voiceover-2026-es">guía completa de voiceover con IA en 2026</a> cubre los pasos siguientes.</p>
 
@@ -74,17 +70,17 @@ Cuando ninguna voz de la biblioteca encaja con el personaje o el tono que necesi
 
 <p><strong>Escala de guía:</strong> valores altos ajustan el resultado al prompt con más fidelidad, pero pueden degradar la calidad de audio si el prompt es muy específico o incluye combinaciones poco habituales. Valores bajos dan más libertad al modelo, con mejor calidad general a costa de precisión. La documentación recomienda valores altos cuando la precisión del acento o el tono es prioritaria. <a href="https://elevenlabs.io/docs/es/eleven-creative/voices/voice-design" rel="noopener noreferrer" target="_blank">ElevenLabs · Diseño de Voz</a></p>
 
-<p><strong>Volumen:</strong> en Diseño de Voz v4 no está disponible como parámetro numérico. Para ajustar el volumen percibido, descríbelo en el prompt: «voz suave y contenida» o «voz potente y proyectada». Intentar modificarlo fuera del prompt en v4 no tiene efecto.</p>
+<p><strong>Volumen:</strong> en Diseño de Voz v4 no está disponible como parámetro numérico. Para ajustar el volumen percibido, descríbelo en el prompt: «voz suave y contenida» o «voz potente y proyectada». Es la vía que indica la documentación para v4.</p>
 
 <p><strong>Calidad de audio:</strong> incluir descriptores como «calidad de estudio» o «calidad de emisión» en el prompt ayuda al modelo a priorizar la limpieza y la fidelidad del audio. Si la voz que buscas es muy específica o de nicho, estos descriptores pueden reducir ligeramente la precisión general del prompt. Es una compensación que vale la pena evaluar caso por caso.</p>
 
 <h2>5) Lo que no funciona bien</h2>
 
-<p>Pedir un acento extranjero con Eleven v4 —por ejemplo, español con acento francés— tiende a producir una voz que suena nativa en lugar de mantener el acento extranjero. La documentación señala esto como una limitación conocida y recomienda usar un Clon de Voz Profesional con una fuerza de clonación alta para esos casos. <a href="https://elevenlabs.io/docs/es/eleven-creative/voices/voice-design" rel="noopener noreferrer" target="_blank">ElevenLabs · Diseño de Voz</a></p>
+<p>Pedir un acento extranjero con Eleven v4 —por ejemplo, inglés con acento francés— puede producir una voz que suena más nativa de lo esperado. La documentación señala esto como una limitación conocida y recomienda usar un Clon de Voz Profesional con una fuerza de clonación alta para esos casos. <a href="https://elevenlabs.io/docs/es/eleven-creative/voices/voice-design" rel="noopener noreferrer" target="_blank">ElevenLabs · Diseño de Voz</a></p>
 
 <p>Usar la palabra «acento» cuando en realidad te refieres a entonación o énfasis puede provocar cambios de dialecto no deseados. La recomendación es describir los patrones de entonación directamente: «entonación ascendente al final de frase», «énfasis en la primera sílaba», etc.</p>
 
-<p>Y los términos asociados a efectos de audio —«reverberación», «eco», «teléfono», «cinta»— afectan negativamente la calidad si no se busca ese efecto a propósito. Si lo que quieres es simular una llamada o una grabación antigua, inclúyelo explícitamente; de lo contrario, evita esas palabras por completo.</p>
+<p>Y los términos asociados a efectos de audio —«reverberación», «eco», «teléfono», «cinta»— pueden afectar negativamente a la calidad. La documentación aconseja evitarlos.</p>
 
 <p>Antes de guardar la voz, genera al menos con dos textos de previsualización distintos para verificar que el comportamiento es estable. Una voz que suena bien con una frase puede resultar inconsistente con otra estructura de oración.</p>
 
