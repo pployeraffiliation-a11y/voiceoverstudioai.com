@@ -3,6 +3,7 @@ import path from 'node:path';
 import matter from 'gray-matter';
 import { compileMDX } from 'next-mdx-remote/rsc';
 import type { Post, PostType } from '@/lib/types';
+import VideoAuClic from '@/components/VideoAuClic';
 import type { TocHeading } from '@/components/TableOfContents';
 
 const CONTENT_DIR = path.join(process.cwd(), 'content');
@@ -340,6 +341,7 @@ export async function getPostByRouteSegments(segments: string[]): Promise<Post |
   // Build-time compilation of trusted local MDX.
   const compiled = await compileMDX({
     source: safeSource,
+    components: { VideoAuClic },
     options: {
       parseFrontmatter: false,
       mdxOptions: {
